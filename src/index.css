@@ -64,6 +64,20 @@ html {
   pointer-events: auto;
 }
 
+.content-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.switch-hint {
+  font-size: 0.72rem;
+  color: #8d8d8d;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
 h1 {
   font-size: 5rem;
   font-weight: 700;
@@ -175,6 +189,47 @@ button:hover::before {
   font-variant-numeric: tabular-nums;
 }
 
+.switch-controls {
+  position: absolute;
+  left: 50%;
+  bottom: 3rem;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  pointer-events: auto;
+}
+
+.switch-btn {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+}
+
+.switch-btn::before {
+  display: none;
+}
+
+.switch-btn:hover {
+  box-shadow: 0 0 18px rgba(122, 206, 255, 0.4);
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.switch-label {
+  min-width: 72px;
+  text-align: center;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: #bbbbbb;
+  text-transform: uppercase;
+}
+
 /* Animations */
 @keyframes fadeIn {
   from {
@@ -218,5 +273,16 @@ button:hover::before {
     top: 6rem;
     right: 1.5rem;
     bottom: auto;
+  }
+
+  .switch-controls {
+    bottom: 1.5rem;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 70%;
+    font-size: 0.7rem;
   }
 }

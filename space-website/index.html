@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TON 618 - The Largest Black Hole</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="loading">
+        <div class="loader"></div>
+        <p>Loading the Universe...</p>
+    </div>
+    
+    <div id="info-panel">
+        <h1>TON 618</h1>
+        <p>The most massive black hole known to humanity</p>
+        <div class="stats">
+            <div class="stat">
+                <span class="label">Mass:</span>
+                <span class="value">66 billion M☉</span>
+            </div>
+            <div class="stat">
+                <span class="label">Distance:</span>
+                <span class="value">18.2 billion light-years</span>
+            </div>
+            <div class="stat">
+                <span class="label">Type:</span>
+                <span class="value">Supermassive Black Hole</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="controls">
+        <button id="toggle-info">Info</button>
+        <button id="toggle-sound">Sound</button>
+        <button id="reset-camera">Reset View</button>
+    </div>
+
+    <canvas id="space-canvas"></canvas>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dat-gui/0.7.9/dat.gui.min.js"></script>
+    <script src="js/space.js"></script>
+</body>
+</html>
