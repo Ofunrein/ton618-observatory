@@ -1,16 +1,84 @@
-# React + Vite
+# Antigravity
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Antigravity is an interactive space visualization built with React, Vite, and Three.js.  
+It presents two black hole targets, TON 618 and Sagittarius A*, with smooth scene transitions, animated UI overlays, and live metric panels.
 
-Currently, two official plugins are available:
+## What It Does
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Renders a cinematic black hole scene in WebGL
+- Lets users switch between two singularity profiles
+- Animates content and data panels during target transitions
+- Supports an interactive camera mode for closer inspection
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite 7
+- Three.js
+- React Three Fiber
+- Drei
+- React Postprocessing (Bloom)
+- Framer Motion
+- Lucide React
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Start the development server
+
+```bash
+npm run dev
+```
+
+By default, Vite serves the app at:
+
+```text
+http://localhost:5173
+```
+
+### 3. Build for production
+
+```bash
+npm run build
+```
+
+### 4. Preview the production build
+
+```bash
+npm run preview
+```
+
+## Controls
+
+- Left arrow / right arrow: switch between TON 618 and Sagittarius A*
+- Bottom left/right buttons: switch targets with the mouse
+- "Explore Singularity" button: toggle interactive camera zoom mode
+- Mouse drag: orbit around the scene
+- Mouse wheel: zoom (only when interactive mode is enabled)
+
+## Available Scripts
+
+- `npm run dev` - run the app in development mode
+- `npm run build` - create a production build
+- `npm run preview` - preview the production build locally
+- `npm run lint` - run ESLint for the repository
+
+## Project Structure
+
+```text
+src/
+  App.jsx          Main UI and target-switching logic
+  BlackHole.jsx    3D singularity rendering and transitions
+  index.css        Global styles and layout
+  main.jsx         App entry point
+```
+
+## Notes
+
+- This project includes a `space-website/` folder with legacy scripts that are separate from the React app.
+- If `npm run lint` reports issues in `space-website/js/space.js`, those do not block running or building the React application.
